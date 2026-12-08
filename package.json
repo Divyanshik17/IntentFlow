@@ -1,0 +1,1 @@
+{"name":"intentflow-os","version":"1.0.0","private":true,"type":"module","description":"Intent-native web navigation with verified application actions","engines":{"node":">=22.13.0"},"scripts":{"start":"node src/server.js","test":"node --test"}}
